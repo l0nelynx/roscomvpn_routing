@@ -1,7 +1,7 @@
 payload:
   # Unreal Engine games
   - PROCESS-NAME-REGEX,(?i).*Win64-Shipping.*
-
+  - PROCESS-NAME,pycharm64.exe
   # Aimbeast
   - PROCESS-NAME-REGEX,Aimbeast.*
 
